@@ -1,0 +1,7 @@
+numpy
+matplotlib
+six
+terminaltables
+typing_extensions
+opencv-python
+pycocotools

@@ -1,0 +1,12 @@
+MP-FSCE-FSOD
+
+This package is an incremental extraction from the local MMFewShot project.
+The framework and related components originate from OpenMMLab MMFewShot and MMDetection.
+
+Original copyright notices retained from the extracted source files:
+Copyright (c) OpenMMLab.
+
+Packaging changes: Python comments and explanatory docstrings were removed;
+local data, checkpoint, work and embedding paths were changed to relative paths.
+Model calculations and experiment parameter values were retained.
+The Apache License 2.0 text supplied by the source project is included in LICENSE.
